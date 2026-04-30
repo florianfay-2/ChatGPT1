@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lernapp: Projektmanagement-Methoden</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>Projektmanagement Lernapp</h1>
+      <p>Lerne die wichtigsten Methoden mit Karten, Quiz und Lernfortschritt.</p>
+    </header>
+
+    <main class="layout">
+      <section class="panel" aria-labelledby="methoden-title">
+        <h2 id="methoden-title">Methoden-Übersicht</h2>
+        <div id="method-list" class="method-list"></div>
+      </section>
+
+      <section class="panel" aria-labelledby="details-title">
+        <h2 id="details-title">Details & Lernkarte</h2>
+        <article id="method-detail" class="detail-card">
+          <p>Wähle links eine Methode aus.</p>
+        </article>
+      </section>
+
+      <section class="panel" aria-labelledby="quiz-title">
+        <h2 id="quiz-title">Quiz</h2>
+        <div id="quiz-container" class="quiz-container"></div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p>Fortschritt: <strong id="progress-label">0%</strong></p>
+      <button id="reset-progress" type="button">Fortschritt zurücksetzen</button>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
